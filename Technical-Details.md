@@ -28,3 +28,6 @@ To be tested:
   - Start the Python REPL: `venv/scripts/python`
   - Import the module: `from swordie_db.database import SwordieDB`
   - Proceed with testing. (See [examples](https://github.com/Bratah123/SwordieDB/wiki/Sample-Code-Fragments))
+
+### API Docs
+  - Sister project to track API Docs: [ProjectShieldieDB](https://kookiiestudios.github.io/ProjectShieldieDB/)
