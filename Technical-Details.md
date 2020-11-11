@@ -5,7 +5,7 @@
 
 To be tested:
  - [x] Python 3.8.6
-    - Tested by: KOOKIIE
+    - Tested by: KOOKIIE on 11th Nov 2020 ([46a0569](https://github.com/Bratah123/SwordieDB/commit/46a0569e657012518021a974fd9a6b62ef01fea8))
  - [ ] Python 3.9
     - TODO: KOOKIIE
  - [ ] Python 3.10
