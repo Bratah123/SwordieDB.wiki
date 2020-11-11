@@ -1,12 +1,13 @@
 ![Spirit](https://media.discordapp.net/attachments/731528944402300977/774813102826979348/spirit_thumbnail.png)
 ## SwordieDB Wiki
   - [Wiki Home][home]
-### Getting Started
-  - [Code Examples][examples]  
-    - [Loading a database][load_db]  
-    - [Fetching character information from database][char_from_db]
-    - [Writing character information to database][char_to_db]
-    - [Advanced character information manipulation][char_advanced]
+### [Getting Started: ](examples)
+#### Database handling: 
+  - [Loading a database][load_db]  
+#### Character information: 
+  - [Fetching character information from database][char_from_db]
+  - [Writing character information to database][char_to_db]
+  - [Advanced character information manipulation][char_advanced]
 ### Miscellaneous
   - [Technical Details][tech]
     - [Set-up][setup]
