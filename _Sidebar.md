@@ -13,7 +13,7 @@
   - [FAQ][faq]
 
 [home]: https://github.com/Bratah123/SwordieDB/wiki
-[examples]: https://github.com/Bratah123/SwordieDB/wiki/Examples
+[examples]: https://github.com/Bratah123/SwordieDB/wiki/Sample-Code-Fragments
 [tech]: https://github.com/Bratah123/SwordieDB/wiki/Technical-Details
 [setup]: https://github.com/Bratah123/SwordieDB/wiki/Technical-Details#how-to-test
 [faq]: https://github.com/Bratah123/SwordieDB/wiki/Frequently-Asked-Questions
