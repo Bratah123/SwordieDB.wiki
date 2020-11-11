@@ -3,7 +3,9 @@
   - [Wiki Home][home]
 ### Getting Started
   - [Code Examples][examples]
+#### Database handling
     - [Loading a database][load_db]
+#### Character information
     - [Fetching character information from database][char_from_db]
     - [Writing character information to database][char_to_db]
     - [Advanced character information manipulation][char_advanced]
