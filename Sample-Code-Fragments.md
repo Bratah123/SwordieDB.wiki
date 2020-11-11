@@ -63,7 +63,7 @@
     char.money = 999999 # Sets money to 999,999 mesos in the database
     # character now has 999,999 mesos
     
-    char.add_money(1) 
+    char.add_mesos(1) 
     # Adds to the current meso count, I.E 999999 + 1 and saves in the database
     # character now has 1,000,000
     
