@@ -27,4 +27,4 @@ To be tested:
   - In the root of the repository,activate the virtual environment (see above)
   - Start the Python REPL: `venv/scripts/python`
   - Import the module: `from swordie_db.database import SwordieDB`
-  - Proceed with testing. (See [examples](https://github.com/Bratah123/SwordieDB/wiki/Examples))
+  - Proceed with testing. (See [examples](https://github.com/Bratah123/SwordieDB/wiki/Sample-Code-Fragments))
