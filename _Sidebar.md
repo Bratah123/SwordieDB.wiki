@@ -8,5 +8,5 @@
   - [FAQ][faq]
 
 [home]: https://github.com/Bratah123/SwordieDB/wiki
-[tech]: [home]/tech
+[tech]: /tech
 [faq]: lorem ipsum
