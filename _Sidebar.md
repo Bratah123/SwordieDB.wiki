@@ -9,7 +9,7 @@
   - [Writing character information to database][char_to_db]
   - [Advanced character information manipulation][char_advanced]
 #### User information:
-  - [Creating a user object]
+  - [User Manipulation]
 ### Miscellaneous
   - [Technical Details][tech]
     - [Set-up][setup]
