@@ -99,3 +99,68 @@
     # setting the character brandon to be level 250
     # set_char_stat(name, column, value)
     ```
+
+## User Manipulation
+- Obtaining a user object
+  ```python
+  from swordie_db.database import SwordieDB
+  
+  # Boilerplate code (see above)
+  swordie = SwordieDB()
+  
+  # Getting a user object from character
+  # Recommended
+  char = swordie.get_char_by_name("brandon")
+  user = char.user
+
+  # Getting a user object from database
+  user = swordie.get_user_by_username("admin")
+  ```
+- Fetching User information
+  ```python
+  from swordie_db.database import SwordieDB
+  
+  # Boilerplate code (see above)
+  swordie = SwordieDB()
+  
+  # Getting a user object from character
+  char = swordie.get_char_by_name("brandon")
+  user = char.user
+
+  ban_reason = user.ban_reason
+  account_type = user.account_type
+  vote_points = user.vote_points
+  is_admin = user.is_admin()
+  # Refer to API documentation for full list of getters
+  ```
+- Writing to User Database with setters
+  - Note: All setters will automatically make changes to database after being set.
+  ```python
+  from swordie_db.database import SwordieDB
+  
+  # Boilerplate code (see above)
+  swordie = SwordieDB()
+  
+  # Getting a user object from character
+  char = swordie.get_char_by_name("brandon")
+  user = char.user
+  
+  user.change_password("admin") # Changes password in database
+  user.ban_reason = "For hacking" # Changes the ban reason in database
+  user.vote_points = 632 # Sets the vote point to 632
+  user.add_vote_points(1) # Adds 1 vote point to existing pool
+  ```
+- Getting information from user table when it may not exist as an attribute in the class
+  ```python
+  from swordie_db.database import SwordieDB
+  
+  # Boilerplate code (see above)
+  swordie = SwordieDB()
+  
+  # Getting a user object from character
+  char = swordie.get_char_by_name("brandon")
+  user = char.user
+  
+  age = char.user.get_stat_by_column("age") # This is also legal
+  gender = user.get_stat_by_column("gender")
+  ```
