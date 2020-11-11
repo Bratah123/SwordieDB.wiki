@@ -5,11 +5,11 @@
 
 To be tested:
  - [x] Python 3.6.12
-    - Tested by: KOOKIIE on 11th Nov 2020 ([46a0569](https://github.com/Bratah123/SwordieDB/commit/46a0569e657012518021a974fd9a6b62ef01fea8))
+    - Tested by: KOOKIIE on 11th Nov 2020 ([e6bb67d](https://github.com/Bratah123/SwordieDB/commit/e6bb67d760105b7d0bc32494f94257689f43d1b6))
  - [x] Python 3.8.6
-    - Tested by: KOOKIIE on 11th Nov 2020 ([46a0569](https://github.com/Bratah123/SwordieDB/commit/46a0569e657012518021a974fd9a6b62ef01fea8))
+    - Tested by: KOOKIIE on 11th Nov 2020 ([e6bb67d](https://github.com/Bratah123/SwordieDB/commit/e6bb67d760105b7d0bc32494f94257689f43d1b6))
  - [x] Python 3.9.0
-    - Tested by: KOOKIIE on 11th Nov 2020 ([46a0569](https://github.com/Bratah123/SwordieDB/commit/46a0569e657012518021a974fd9a6b62ef01fea8))
+    - Tested by: KOOKIIE on 11th Nov 2020 ([e6bb67d](https://github.com/Bratah123/SwordieDB/commit/e6bb67d760105b7d0bc32494f94257689f43d1b6))
  - [ ] Python 3.10.0
     - Awaiting stable release
     
