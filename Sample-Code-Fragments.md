@@ -1,5 +1,5 @@
-## Sample Code Fragments
-- How to create a character object and swordie database object.
+## Loading a database
+- How to create a character object with a genric swordie database object.
     ```python
     from swordie_db.database import SwordieDB
     
@@ -24,11 +24,12 @@
     # All Parameters are optional
     swordie_with_schema = SwordieDB(schema="spirit") # This is also a legal/functional instantiation.
     ```
+## Fetching character information from database
 - Getting information from a character (getters).
     ```python
     from swordie_db.database import SwordieDB
     
-    # Boiler plate code
+    # Boilerplate code (see above)
     swordie = SwordieDB()
     
     char = swordie.get_char_by_name("brandon") # Creating character object
@@ -48,12 +49,13 @@
     print("Character level:", level)
     print("Character honor exp:", honor_exp)
     ```
+## Writing character information to database
 - Writing new data to database from a character (setters).
     - Note: All setter methods in the character class automatically saves to database after setting.
     ```python
     from swordie_db.database import SwordieDB
     
-    # Boiler plate code
+    # Boilerplate code (see above)
     swordie = SwordieDB()
     
     char = swordie.get_char_by_name("brandon") # Creating character object
@@ -69,11 +71,13 @@
     
     char.add_fame(1) # Adds 1 fame to the existing count and saves to database
     ```
+
+## Advanced character information manipulation
 - Setting stats that may not exist as a property in character class.
     ```python
     from swordie_db.database import SwordieDB
     
-    # Boiler plate code
+    # Boilerplate code (see above)
     swordie = SwordieDB()
     
     char = swordie.get_char_by_name("brandon")
@@ -86,7 +90,7 @@
     ```python
     from swordie_db.database import SwordieDB
     
-    # Boiler plate code
+    # Boilerplate code (see above)
     swordie = SwordieDB()
     
     swordie.set_char_stat("brandon", "level", 250) 
