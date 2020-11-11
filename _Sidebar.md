@@ -3,6 +3,10 @@
   - [Wiki Home][home]
 ### Getting Started
   - [Code Examples][examples]
+    - [Loading a database][load_db]
+    - [Fetching character information from database][char_from_db]
+    - [Writing character information to database][char_to_db]
+    - [Advanced character information manipulation][char_advanced]
 ### Miscellaneous
   - [Technical Details][tech]
     - [Set-up][setup]
@@ -13,3 +17,8 @@
 [tech]: https://github.com/Bratah123/SwordieDB/wiki/Technical-Details
 [setup]: https://github.com/Bratah123/SwordieDB/wiki/Technical-Details#how-to-test
 [faq]: https://github.com/Bratah123/SwordieDB/wiki/Frequently-Asked-Questions
+
+[load_db]: https://github.com/Bratah123/SwordieDB/wiki/Sample-Code-Fragments#loading-a-database
+[char_from_db]: https://github.com/Bratah123/SwordieDB/wiki/Sample-Code-Fragments#fetching-character-information-from-database
+[char_to_db]: https://github.com/Bratah123/SwordieDB/wiki/Sample-Code-Fragments#writing-character-information-to-database
+[char_advanced]: https://github.com/Bratah123/SwordieDB/wiki/Sample-Code-Fragments#advanced-character-information-manipulation
