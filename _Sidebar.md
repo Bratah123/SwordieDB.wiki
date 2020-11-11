@@ -12,4 +12,4 @@
 [examples]: https://github.com/Bratah123/SwordieDB/wiki/Examples
 [tech]: https://github.com/Bratah123/SwordieDB/wiki/Technical-Details
 [setup]: https://github.com/Bratah123/SwordieDB/wiki/Technical-Details#how-to-test
-[faq]: https://github.com/Bratah123/SwordieDB/wiki/Technical-Details
+[faq]: https://github.com/Bratah123/SwordieDB/wiki/Frequently-Asked-Questions
