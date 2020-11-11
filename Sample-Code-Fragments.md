@@ -1,3 +1,5 @@
+### API Docs Project: [Full list of APIs](https://kookiiestudios.github.io/ProjectShieldieDB/)
+
 ## Loading a database
 - How to create a character object with a genric swordie database object.
     ```python
