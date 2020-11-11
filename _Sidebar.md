@@ -1,7 +1,7 @@
 ![Spirit](https://media.discordapp.net/attachments/731528944402300977/774813102826979348/spirit_thumbnail.png)
 ## SwordieDB Wiki
   - [Wiki Home][home]
-## Getting Started
+### Getting Started
   - [Code Examples][examples]
 ### Miscellaneous
   - [Technical Details][tech]
