@@ -1,0 +1,1 @@
+A **TEAM SPIRIT** Project • [SwordieDB](https://pypi.org/project/swordiedb/) • [SpiritMS](https://discord.gg/BWp2CR8Fqj) • [SpiritSuite](https://github.com/KOOKIIEStudios/SpiritSuite) • [MaplestoryDiscBot](https://github.com/Descended/MaplestoryDiscBot/)
