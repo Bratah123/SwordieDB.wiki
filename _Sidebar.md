@@ -9,7 +9,7 @@
   - [Writing character information to database][char_to_db]
   - [Advanced character information manipulation][char_advanced]
 #### User information:
-  - [User Manipulation][user_manipulation]
+  - [User object manipulation][user]
 ### Miscellaneous
   - [Technical Details][tech]
     - [Set-up][setup]
@@ -17,6 +17,7 @@
 
 [home]: https://github.com/Bratah123/SwordieDB/wiki
 [examples]: https://github.com/Bratah123/SwordieDB/wiki/Sample-Code-Fragments
+[user]: https://github.com/Bratah123/SwordieDB/wiki/Sample-Code-Fragments#user-manipulation
 [tech]: https://github.com/Bratah123/SwordieDB/wiki/Technical-Details
 [setup]: https://github.com/Bratah123/SwordieDB/wiki/Technical-Details#how-to-test
 [faq]: https://github.com/Bratah123/SwordieDB/wiki/Frequently-Asked-Questions
@@ -25,4 +26,3 @@
 [char_from_db]: https://github.com/Bratah123/SwordieDB/wiki/Sample-Code-Fragments#fetching-character-information-from-database
 [char_to_db]: https://github.com/Bratah123/SwordieDB/wiki/Sample-Code-Fragments#writing-character-information-to-database
 [char_advanced]: https://github.com/Bratah123/SwordieDB/wiki/Sample-Code-Fragments#advanced-character-information-manipulation
-[user_manipulation]: https://github.com/Bratah123/SwordieDB/wiki/Sample-Code-Fragments#user-manipulation
