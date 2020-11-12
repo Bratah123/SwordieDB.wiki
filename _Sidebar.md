@@ -10,6 +10,8 @@
   - [Advanced character information manipulation][char_advanced]
 #### User information:
   - [User object manipulation][user]
+#### Inventory information
+  - [Inventory information][inventory]
 ### Miscellaneous
   - [Technical Details][tech]
     - [Set-up][setup]
@@ -26,3 +28,4 @@
 [char_from_db]: https://github.com/Bratah123/SwordieDB/wiki/Sample-Code-Fragments#fetching-character-information-from-database
 [char_to_db]: https://github.com/Bratah123/SwordieDB/wiki/Sample-Code-Fragments#writing-character-information-to-database
 [char_advanced]: https://github.com/Bratah123/SwordieDB/wiki/Sample-Code-Fragments#advanced-character-information-manipulation
+[inventory]: https://github.com/Bratah123/SwordieDB/wiki/Sample-Code-Fragments#inventory-information
