@@ -29,5 +29,8 @@ To be tested:
   - Import the module: `from swordie_db.database import SwordieDB`
   - Proceed with testing. (See [examples](https://github.com/Bratah123/SwordieDB/wiki/Sample-Code-Fragments))
 
+### Automated Unit Testing
+  - Sister project to produce independent test results: [ProjectShieldieDB Repository](https://github.com/KOOKIIEStudios/ProjectShieldieDB)
+
 ### API Docs
-  - Sister project to track API Docs: [ProjectShieldieDB](https://kookiiestudios.github.io/ProjectShieldieDB/)
+  - Sister project to produce independent API Docs: [ProjectShieldieDB API Docs for SwordieDB](https://kookiiestudios.github.io/ProjectShieldieDB/)
