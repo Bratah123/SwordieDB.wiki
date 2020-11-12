@@ -164,3 +164,47 @@
   age = char.user.get_stat_by_column("age") # This is also legal
   gender = user.get_stat_by_column("gender")
   ```
+## Inventory Information
+- Obtaining an Inventory Object, and various inventory types.
+  ```python
+  from swordie_db.database import SwordieDB
+  
+  # Boilerplate code (see above)
+  swordie = SwordieDB()
+  
+  # Getting a user object from character
+  char = swordie.get_char_by_name("brandon")
+  
+  # Getting an inventory object
+  inventory = char.inventory
+
+  # Getting specific inventory tabs
+  equip_inventory = inventory.equip_inv
+  consume_inventory = inventory.consume_inv
+  etc_inventory = inventory.etc_inv
+  setup_inventory = inventory.install_inv
+  equipped_invnentory = inventory.equipped_inv
+  cash_inventory = inventory.cash_inv
+  ```
+- Getting specific item information from inventory.
+  ```python
+  from swordie_db.database import SwordieDB
+  
+  # Boilerplate code (see above)
+  swordie = SwordieDB()
+  
+  # Getting a user object from character
+  char = swordie.get_char_by_name("brandon")
+  
+  # Getting an inventory object
+  inventory = char.inventory
+
+  # Getting consume inventory
+  consume_inv = inventory.consume_inv
+  first_item = consume[1]["itemid"] # consume[1] indicates we want to get the item in bag index 1
+  
+  # Using it in loops
+  for item in consume_inv:
+    itemid = item["itemid"]
+    print(itemid)
+  ```
