@@ -201,10 +201,16 @@
 
   # Getting consume inventory
   consume_inv = inventory.consume_inv
-  first_item = consume[1]["itemid"] # consume[1] indicates we want to get the item in bag index 1
+  item_id = consume_inv[1]["itemid"] # consume_inv[1] indicates we want to get the item in bag index 1
+  quantity = consume_inv[1]["quantity"] # consume_inv[1] indicates we want to get the item in that bag index
+  # Read API Docs to get more information on other item stats you can get!
   
   # Using it in loops
   for bag_index in consume_inv:
     itemid = consume_inv[bag_index]["itemid"]
     print(itemid)
+
+  # Using it for conditionals
+  if inventory.is_equipping(5100002): # checking if the character is current equiping item id: 5100002 (pseudo id num)
+    print("Do something")
   ```
