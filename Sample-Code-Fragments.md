@@ -204,7 +204,7 @@
   first_item = consume[1]["itemid"] # consume[1] indicates we want to get the item in bag index 1
   
   # Using it in loops
-  for item in consume_inv:
-    itemid = item["itemid"]
+  for bag_index in consume_inv:
+    itemid = consume_inv[bag_index]["itemid"]
     print(itemid)
   ```
